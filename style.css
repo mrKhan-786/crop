@@ -1,0 +1,245 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:linear-gradient(120deg,#2e7d32,#81c784);
+min-height:100vh;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:60px 20px;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+
+/* UPLOAD CARD */
+
+.upload-container{
+display:flex;
+justify-content:center;
+margin-top:40px;
+}
+
+.upload-card{
+
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(12px);
+
+padding:40px;
+
+border-radius:15px;
+
+width:400px;
+
+text-align:center;
+
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+
+/* DRAG DROP */
+
+#drop-area{
+
+border:2px dashed white;
+
+padding:30px;
+
+border-radius:10px;
+
+margin:20px 0;
+
+}
+
+#drop-area button{
+
+margin-top:10px;
+
+padding:10px 20px;
+
+border:none;
+
+background:white;
+
+color:#2e7d32;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+
+/* IMAGE PREVIEW */
+
+#preview{
+
+width:100%;
+
+margin-top:20px;
+
+border-radius:10px;
+
+display:none;
+
+}
+
+
+/* ANALYZE BUTTON */
+
+#analyzeBtn{
+
+margin-top:20px;
+
+padding:12px;
+
+width:100%;
+
+border:none;
+
+background:#1b5e20;
+
+color:white;
+
+border-radius:6px;
+
+cursor:pointer;
+
+}
+
+
+/* LOADER */
+
+.loader{
+
+display:none;
+
+text-align:center;
+
+margin-top:30px;
+
+}
+
+.spinner{
+
+width:50px;
+
+height:50px;
+
+border:5px solid rgba(255,255,255,0.3);
+
+border-top:5px solid white;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+margin:auto;
+
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+
+/* RESULT CARD */
+
+.results{
+
+display:none;
+
+margin-top:40px;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.disease-card{
+
+background:rgba(255,255,255,0.1);
+
+padding:30px;
+
+border-radius:15px;
+
+width:400px;
+
+text-align:center;
+
+backdrop-filter:blur(10px);
+
+}
+
+.treatment{
+
+margin-top:10px;
+
+font-size:14px;
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+margin-top:80px;
+
+padding:20px;
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.upload-card{
+
+width:90%;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+}

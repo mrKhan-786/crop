@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CropAI - Disease Detection</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2 class="logo">🌿 CropAI</h2>
+
+<ul>
+<li>Home</li>
+<li>Detect</li>
+<li>About</li>
+</ul>
+
+</nav>
+
+
+<section class="hero">
+
+<h1>AI Crop Disease Detection</h1>
+
+<p>Upload crop leaf image and detect diseases instantly using Artificial Intelligence</p>
+
+</section>
+
+
+
+<section class="upload-container">
+
+<div class="upload-card">
+
+<h3>Upload Crop Image</h3>
+
+<div id="drop-area">
+
+<p>Drag & Drop Image Here</p>
+
+<span>or</span>
+
+<input type="file" id="fileInput" hidden>
+
+<button id="uploadBtn">Choose Image</button>
+
+</div>
+
+<img id="preview">
+
+<button id="analyzeBtn">Analyze Crop</button>
+
+</div>
+
+</section>
+
+
+
+<div class="loader" id="loader">
+
+<div class="spinner"></div>
+
+<p>Analyzing Crop Disease...</p>
+
+</div>
+
+
+
+<section class="results" id="results">
+
+<div class="disease-card">
+
+<h2>Disease Name</h2>
+
+
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>AI Crop Disease Detection © 2026</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
